@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>Happy New Year 2027 — Ange</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fireworks" aria-hidden="true"></canvas><div class="stars" aria-hidden="true"></div>
+<main class="shell">
+<header class="topbar"><div class="monogram">A</div><span>UNE ATTENTION SIGNÉE ANGE</span><span class="edition">ÉDITION 2027</span></header>
+<section class="intro" id="intro">
+<p class="kicker">✦ UNE NOUVELLE ANNÉE, DE NOUVEAUX ESPOIRS ✦</p>
+<h1>Une surprise<br><em>t'attend…</em></h1>
+<p class="intro-copy" id="introCopy">Prêt(e) à découvrir tes vœux pour 2027 ?</p>
+<button class="start-button" id="startButton"><span>Découvrir ma surprise</span><span>↗</span></button>
+</section>
+<section class="countdown" id="countdown" aria-live="polite" hidden>
+<p class="kicker">QUE LA MAGIE COMMENCE</p><div class="count-number" id="countNumber">3</div><p class="count-caption">Prépare-toi à célébrer…</p>
+</section>
+<section class="reveal" id="reveal" aria-live="polite" hidden>
+<p class="kicker">✦ BONNE ANNÉE ✦</p><div class="year-wrap"><span class="year">2027</span></div>
+<h2 id="recipientTitle">Une merveilleuse année à toi !</h2>
+<div class="message-panel"><p id="wishText"></p><div class="rule">✧</div><p class="signoff">Avec toute mon affection,</p><p class="signature">Ange <span>♥</span></p></div>
+<button class="replay-button" id="replayButton">Revivre la surprise ↻</button>
+</section>
+<footer>Que 2027 soit une année lumineuse.</footer>
+</main><script src="script.js"></script>
+</body></html>
